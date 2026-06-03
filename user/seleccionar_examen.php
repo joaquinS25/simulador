@@ -59,7 +59,7 @@ $capitulos = $stmt->get_result();
 </nav>
 
 <div class="container mt-5">
-
+<a href="panel.php" class="btn btn-secondary">Volver</a>
 <h3 class="text-center mb-4">Selecciona un Capítulo</h3>
 
 <div class="row g-4">

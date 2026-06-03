@@ -124,7 +124,19 @@ if($capitulo == "final"){
     </div>
 </div>
 
-<a href="panel.php" class="btn btn-secondary">Volver</a>
+<div class="d-flex gap-2">
+
+    <a href="seleccionar_examen.php?cuestionario=<?= $cuestionario ?>" 
+       class="btn btn-primary">
+        📚 Capítulos
+    </a>
+
+    <a href="panel.php" 
+       class="btn btn-secondary">
+        🏠 Panel
+    </a>
+
+</div>
 </div>
 
 <!-- 🔢 NAVEGACIÓN -->
